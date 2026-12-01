@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pixel Panda — cursor tracking demo</title>
+<style>
+:root{--bg:#FAF9F5;--fg:#0A0A0A;--band:#7CC4FA}
+@media(prefers-color-scheme:dark){:root{--bg:#101115;--fg:#F4F4F6;--band:#14243A}}
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--fg);font:14px "JetBrains Mono",monospace}
+.wrap{text-align:center} svg{width:min(60vw,360px);background:var(--band);border:2px solid var(--fg);image-rendering:pixelated}
+p{opacity:.7}
+</style>
+<div class="wrap">
+<svg id="panda" viewBox="0 0 88 88" xmlns="http://www.w3.org/2000/svg"><path fill="#15161A" shape-rendering="crispEdges" d="M12 4h12v4h-12zM64 4h12v4h-12zM8 8h20v4h-20zM60 8h20v4h-20zM8 12h20v4h-20zM60 12h20v4h-20zM8 16h12v4h-12zM68 16h12v4h-12zM8 20h8v4h-8zM72 20h8v4h-8zM16 28h16v4h-16zM56 28h16v4h-16zM12 32h24v4h-24zM52 32h24v4h-24zM12 36h24v4h-24zM52 36h24v4h-24zM12 40h24v4h-24zM52 40h24v4h-24zM12 44h24v4h-24zM52 44h24v4h-24zM16 48h16v4h-16zM56 48h16v4h-16zM40 52h8v4h-8zM40 56h8v4h-8zM36 60h4v4h-4zM48 60h4v4h-4zM12 68h8v4h-8zM68 68h8v4h-8zM8 72h12v4h-12zM68 72h12v4h-12zM4 76h16v4h-16zM68 76h16v4h-16zM4 80h16v4h-16zM68 80h16v4h-16zM4 84h16v4h-16zM68 84h16v4h-16z"/><path fill="#D5DAE3" shape-rendering="crispEdges" d="M16 56h4v4h-4zM68 56h4v4h-4zM20 60h8v4h-8zM60 60h8v4h-8zM28 64h32v4h-32z"/><path fill="#FFFFFF" shape-rendering="crispEdges" d="M28 12h32v4h-32zM20 16h48v4h-48zM16 20h56v4h-56zM12 24h64v4h-64zM8 28h8v4h-8zM32 28h24v4h-24zM72 28h8v4h-8zM8 32h4v4h-4zM36 32h16v4h-16zM76 32h4v4h-4zM4 36h8v4h-8zM36 36h16v4h-16zM76 36h8v4h-8zM4 40h8v4h-8zM36 40h16v4h-16zM76 40h8v4h-8zM8 44h4v4h-4zM36 44h16v4h-16zM76 44h4v4h-4zM8 48h8v4h-8zM32 48h24v4h-24zM72 48h8v4h-8zM12 52h28v4h-28zM48 52h28v4h-28zM20 56h20v4h-20zM48 56h20v4h-20zM28 60h8v4h-8zM40 60h8v4h-8zM52 60h8v4h-8zM20 64h8v4h-8zM60 64h8v4h-8zM20 68h48v4h-48zM20 72h48v4h-48zM20 76h48v4h-48zM20 80h48v4h-48zM20 84h48v4h-48z"/>
+<g id="eyes">
+<rect class="e" data-bx="20" x="20" y="36" width="8" height="8" fill="#fff" shape-rendering="crispEdges"/>
+<rect class="e" data-bx="60" x="60" y="36" width="8" height="8" fill="#fff" shape-rendering="crispEdges"/>
+</g></svg>
+<p>move your mouse — the panda is watching 🐼</p>
+</div>
+<script>
+const svg=document.getElementById('panda'),eyes=[...document.querySelectorAll('.e')],g=document.getElementById('eyes');
+let tx=0,ty=0;
+function look(cx,cy){
+  const r=svg.getBoundingClientRect(),dx=cx-(r.left+r.width/2),dy=cy-(r.top+r.height/2),d=Math.hypot(dx,dy)||1;
+  const k=Math.min(1,d/(r.width*.6));            // closer cursor = smaller move
+  tx=Math.round(Math.max(-1,Math.min(1,dx/d*k*1.6)))*4;   // 1-cell pixel steps like the README version
+  ty=Math.round(Math.max(-1,Math.min(1,dy/d*k*1.6)))*4;
+  g.setAttribute('transform',`translate(${tx} ${ty})`);
+}
+addEventListener('pointermove',e=>look(e.clientX,e.clientY));
+addEventListener('touchmove',e=>look(e.touches[0].clientX,e.touches[0].clientY),{passive:true});
+function blink(){
+  eyes.forEach(e=>{e.setAttribute('height',2);e.setAttribute('y',39)});
+  setTimeout(()=>eyes.forEach(e=>{e.setAttribute('height',8);e.setAttribute('y',36)}),140);
+  setTimeout(blink,2200+Math.random()*3200);
+}
+setTimeout(blink,1500);
+</script></html>

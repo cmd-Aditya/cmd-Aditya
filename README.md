@@ -1,16 +1,41 @@
-## Hi there 👋
+<!-- Swiss-Bauhaus Pixel profile for @cmd-Aditya · animated pixel panda (blinks + looks around) -->
 
-<!--
-**cmd-Aditya/cmd-Aditya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <a href="https://github.com/cmd-Aditya">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+      <img src="./assets/hero-light.svg" alt="Aditya Mestry — BSc CS student, Python, frontend, UI/UX and AI/ML" width="100%">
+    </picture>
+  </a>
+</p>
 
-Here are some ideas to get you started:
+<p>
+  <a href="https://github.com/cmd-Aditya"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" alt="@cmd-Aditya" height="30"></picture></a>
+  <a href="https://github.com/cmd-Aditya/KesslerGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-flagship-dark.svg"><img src="./assets/btn-flagship-light.svg" alt="KesslerGrid" height="30"></picture></a>
+  <a href="https://github.com/cmd-Aditya?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg"><img src="./assets/btn-repos-light.svg" alt="Repositories" height="30"></picture></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg">
+    <img src="./assets/sec-work-light.svg" alt="Selected Repositories" width="100%">
+  </picture>
+</p>
+
+<p>
+  <a href="https://github.com/cmd-Aditya/CoolCorridor"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-coolcorridor-dark.svg"><img src="./assets/card-coolcorridor-light.svg" alt="CoolCorridor" width="49%"></picture></a>&nbsp;<a href="https://github.com/cmd-Aditya/metrocycle-demand-planning"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-metrocycle-dark.svg"><img src="./assets/card-metrocycle-light.svg" alt="metrocycle-demand-planning" width="49%"></picture></a>
+</p>
+<p>
+  <a href="https://github.com/cmd-Aditya/KesslerGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-kesslergrid-dark.svg"><img src="./assets/card-kesslergrid-light.svg" alt="KesslerGrid" width="100%"></picture></a>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg">
+    <img src="./assets/sec-activity-light.svg" alt="Contribution Activity" width="100%">
+  </picture>
+</p>
+
+<p>
+  <img src="https://ghchart.rshah.org/00A3CC/cmd-Aditya" alt="cmd-Aditya contribution graph" width="100%">
+</p>
