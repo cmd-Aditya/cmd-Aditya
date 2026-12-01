@@ -1,16 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="417" height="194" viewBox="0 0 417 194" role="img" aria-label="metrocycle-demand-planning">
-  <rect x="0.5" y="0.5" width="416" height="193" fill="#16181F" stroke="#2E313D" stroke-width="1"/>
-  <rect x="1" y="1" width="415" height="48" fill="#14243A"/><path fill="#1F3C63" shape-rendering="crispEdges" d="M8 1h6v6h-6zM2 7h18v6h-18zM8 13h6v6h-6zM26 19h6v6h-6zM20 25h18v6h-18zM26 31h6v6h-6zM44 1h6v6h-6zM38 7h18v6h-18zM44 13h6v6h-6zM62 19h6v6h-6zM56 25h18v6h-18zM62 31h6v6h-6zM80 1h6v6h-6zM74 7h18v6h-18zM80 13h6v6h-6zM98 19h6v6h-6zM92 25h18v6h-18zM98 31h6v6h-6zM116 1h6v6h-6zM110 7h18v6h-18zM116 13h6v6h-6zM134 19h6v6h-6zM128 25h18v6h-18zM134 31h6v6h-6zM152 1h6v6h-6zM146 7h18v6h-18zM152 13h6v6h-6zM170 19h6v6h-6zM164 25h18v6h-18zM170 31h6v6h-6zM188 1h6v6h-6zM182 7h18v6h-18zM188 13h6v6h-6zM206 19h6v6h-6zM200 25h18v6h-18zM206 31h6v6h-6zM224 1h6v6h-6zM218 7h18v6h-18zM224 13h6v6h-6zM242 19h6v6h-6zM236 25h18v6h-18zM242 31h6v6h-6zM260 1h6v6h-6zM254 7h18v6h-18zM260 13h6v6h-6zM278 19h6v6h-6zM272 25h18v6h-18zM278 31h6v6h-6zM296 1h6v6h-6zM290 7h18v6h-18zM296 13h6v6h-6zM314 19h6v6h-6zM308 25h18v6h-18zM314 31h6v6h-6zM332 1h6v6h-6zM326 7h18v6h-18zM332 13h6v6h-6zM350 19h6v6h-6zM344 25h18v6h-18zM350 31h6v6h-6zM368 1h6v6h-6zM362 7h18v6h-18zM368 13h6v6h-6zM386 19h6v6h-6zM380 25h18v6h-18zM386 31h6v6h-6zM404 1h6v6h-6zM398 7h18v6h-18zM404 13h6v6h-6zM8 37h6v6h-6zM2 43h18v6h-18zM44 37h6v6h-6zM38 43h18v6h-18zM80 37h6v6h-6zM74 43h18v6h-18zM116 37h6v6h-6zM110 43h18v6h-18zM152 37h6v6h-6zM146 43h18v6h-18zM188 37h6v6h-6zM182 43h18v6h-18zM224 37h6v6h-6zM218 43h18v6h-18zM260 37h6v6h-6zM254 43h18v6h-18zM296 37h6v6h-6zM290 43h18v6h-18zM332 37h6v6h-6zM326 43h18v6h-18zM368 37h6v6h-6zM362 43h18v6h-18zM404 37h6v6h-6zM398 43h18v6h-18z"/>
-  <line x1="0.5" y1="49.5" x2="416.5" y2="49.5" stroke="#2E313D" stroke-width="1"/>
-  <rect x="14" y="14" width="116" height="22" fill="#F4F4F6"/>
-  <text x="22" y="28.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" fill="#101115">(02) JavaScript</text>
-  <rect x="367" y="7" width="36" height="36" fill="#F4F4F6" stroke="#2E313D" stroke-width="1"/>
-  <rect x="375" y="15" width="10" height="10" fill="#60A5FA" shape-rendering="crispEdges"/>
-  <rect x="388" y="25" width="7" height="7" fill="#101115" shape-rendering="crispEdges"/>
-  <text x="16" y="80" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="19" font-weight="800" fill="#F4F4F6">metrocycle-demand-planning</text>
-  <text x="401" y="79" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" fill="#7C8091">↗</text>
-  <text x="16" y="106" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="12.5" fill="#B4B6C2">Production-grade demand forecasting &amp; capacity</text>
-  <text x="16" y="125" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="12.5" fill="#B4B6C2">planning for bike-share operations.</text>
-  <line x1="16" y1="152" x2="401" y2="152" stroke="#232631" stroke-width="1"/>
-  <text x="16" y="174" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#7C8091">JavaScript · Forecasting</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="417" height="194" viewBox="0 0 417 194" role="img" aria-label="MetroCycle — Demand Forecasting">
+  <title>MetroCycle — Demand Forecasting</title>
+  <rect x="0.5" y="0.5" width="416" height="193" fill="#101115"/>
+  <g shape-rendering="crispEdges"><rect x="1" y="1" width="415" height="54" fill="#D88AD4"/><path fill="#A855A3" d="M7 1h6v6h-6zM43 1h6v6h-6zM79 1h6v6h-6zM115 1h6v6h-6zM151 1h6v6h-6zM187 1h6v6h-6zM223 1h6v6h-6zM259 1h6v6h-6zM295 1h6v6h-6zM331 1h6v6h-6zM367 1h6v6h-6zM403 1h6v6h-6zM1 7h18v6h-18zM37 7h18v6h-18zM73 7h18v6h-18zM109 7h18v6h-18zM145 7h18v6h-18zM181 7h18v6h-18zM217 7h18v6h-18zM253 7h18v6h-18zM289 7h18v6h-18zM325 7h18v6h-18zM361 7h18v6h-18zM397 7h18v6h-18zM7 13h6v6h-6zM43 13h6v6h-6zM79 13h6v6h-6zM115 13h6v6h-6zM151 13h6v6h-6zM187 13h6v6h-6zM223 13h6v6h-6zM259 13h6v6h-6zM295 13h6v6h-6zM331 13h6v6h-6zM367 13h6v6h-6zM403 13h6v6h-6zM25 19h6v6h-6zM61 19h6v6h-6zM97 19h6v6h-6zM133 19h6v6h-6zM169 19h6v6h-6zM205 19h6v6h-6zM241 19h6v6h-6zM277 19h6v6h-6zM313 19h6v6h-6zM349 19h6v6h-6zM385 19h6v6h-6zM19 25h18v6h-18zM55 25h18v6h-18zM91 25h18v6h-18zM127 25h18v6h-18zM163 25h18v6h-18zM199 25h18v6h-18zM235 25h18v6h-18zM271 25h18v6h-18zM307 25h18v6h-18zM343 25h18v6h-18zM379 25h18v6h-18zM415 25h1v6h-1zM25 31h6v6h-6zM61 31h6v6h-6zM97 31h6v6h-6zM133 31h6v6h-6zM169 31h6v6h-6zM205 31h6v6h-6zM241 31h6v6h-6zM277 31h6v6h-6zM313 31h6v6h-6zM349 31h6v6h-6zM385 31h6v6h-6zM7 37h6v6h-6zM43 37h6v6h-6zM79 37h6v6h-6zM115 37h6v6h-6zM151 37h6v6h-6zM187 37h6v6h-6zM223 37h6v6h-6zM259 37h6v6h-6zM295 37h6v6h-6zM331 37h6v6h-6zM367 37h6v6h-6zM403 37h6v6h-6zM1 43h18v6h-18zM37 43h18v6h-18zM73 43h18v6h-18zM109 43h18v6h-18zM145 43h18v6h-18zM181 43h18v6h-18zM217 43h18v6h-18zM253 43h18v6h-18zM289 43h18v6h-18zM325 43h18v6h-18zM361 43h18v6h-18zM397 43h18v6h-18zM7 49h6v6h-6zM43 49h6v6h-6zM79 49h6v6h-6zM115 49h6v6h-6zM151 49h6v6h-6zM187 49h6v6h-6zM223 49h6v6h-6zM259 49h6v6h-6zM295 49h6v6h-6zM331 49h6v6h-6zM367 49h6v6h-6zM403 49h6v6h-6z"/></g>
+  <line x1="0.5" y1="54.5" x2="416.5" y2="54.5" stroke="#2E313D" stroke-width="1"/>
+  <line x1="18" y1="154.5" x2="399" y2="154.5" stroke="#232631" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="416" height="193" fill="none" stroke="#2E313D" stroke-width="1"/>
+
+  <!-- Top Left Index Pill on Weave Band -->
+  <rect x="16" y="16" width="162" height="22" fill="#0A0A0A"/>
+  <text x="24" y="30.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="600" fill="#FFFFFF">(02) Demand Forecasting</text>
+
+  <!-- Top Right Framed 16x16 Bauhaus Pixel Emblem -->
+  <rect x="361" y="5" width="44" height="44" fill="#0A0A0A"/>
+  <g shape-rendering="crispEdges"><path fill="#F5B700" d="M390.5 9.5h7.5v2.5h-7.5zM388 12h10v2.5h-10zM383 14.5h5v2.5h-5zM393 14.5h5v2.5h-5zM380.5 17h5v2.5h-5zM375.5 19.5h5v2.5h-5zM373 22h5v2.5h-5zM368 24.5h5v2.5h-5z"/><path fill="#38BDF8" d="M393 19.5h5v2.5h-5zM393 22h5v2.5h-5zM393 24.5h5v2.5h-5zM393 27h5v2.5h-5zM373 29.5h5v2.5h-5zM393 29.5h5v2.5h-5zM373 32h5v2.5h-5zM393 32h5v2.5h-5zM373 34.5h5v2.5h-5zM393 34.5h5v2.5h-5zM373 37h5v2.5h-5zM393 37h5v2.5h-5z"/><path fill="#F3ACF0" d="M383 24.5h5v2.5h-5zM383 27h5v2.5h-5zM383 29.5h5v2.5h-5zM383 32h5v2.5h-5zM365.5 34.5h5v2.5h-5zM383 34.5h5v2.5h-5zM365.5 37h5v2.5h-5zM383 37h5v2.5h-5z"/><path fill="#FFFFFF" d="M365.5 39.5h35v2.5h-35z"/></g>
+
+  <!-- Project Title & Crisp Two-Line Copy -->
+  <text x="18" y="84" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="20" font-weight="800" letter-spacing="-0.4" fill="#F4F4F6">MetroCycle</text>
+  <text x="399" y="82" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="600" fill="#B4B6C2">metrocycle-demand-planning &#8599;</text>
+
+  <text x="18" y="110" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="12.5" fill="#B4B6C2">Production-grade demand forecasting &amp; capacity</text>
+  <text x="18" y="129" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="12.5" fill="#B4B6C2">planning system for bike-share fleet operations.</text>
+
+  <!-- Bottom Spec Strip -->
+  <rect x="18" y="169" width="6" height="6" fill="#D88AD4" stroke="#0A0A0A" stroke-width="0.6" shape-rendering="crispEdges"/>
+  <text x="31" y="176" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#7C8091">JavaScript · Forecasting · Analytics</text>
+  <text x="399" y="176" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="12" font-weight="700" fill="#F4F4F6">&#8594;</text>
 </svg>
