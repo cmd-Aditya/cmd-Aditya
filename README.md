@@ -28,6 +28,9 @@
 <p>
   <a href="https://github.com/cmd-Aditya/KesslerGrid"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-kesslergrid-dark.svg"><img src="./assets/card-kesslergrid-light.svg" alt="KesslerGrid" width="49%"></picture></a>&nbsp;<a href="https://github.com/cmd-Aditya/neon-abyss"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-neon-abyss-dark.svg"><img src="./assets/card-neon-abyss-light.svg" alt="Neon Abyss" width="49%"></picture></a>
 </p>
+<p>
+  <a href="https://github.com/cmd-Aditya/Smart-Green-Zone-Guardian"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-green-zone-guardian-dark.svg"><img src="./assets/card-green-zone-guardian-light.svg" alt="Smart Green Zone Guardian" width="100%"></picture></a>
+</p>
 
 <p>
   <picture>

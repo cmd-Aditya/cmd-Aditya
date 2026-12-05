@@ -3,5 +3,5 @@
   <rect x="0" y="17" width="7" height="7" fill="#00A3CC" stroke="#0A0A0A" stroke-width="0.8" shape-rendering="crispEdges"/>
   <text x="15" y="25" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="600" fill="#71717A">(projects)</text>
   <text x="94" y="25" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif' font-size="14" font-weight="700" fill="#0A0A0A">Selected Repositories</text>
-  <text x="846" y="25" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#71717A">(04 featured repos)</text>
+  <text x="846" y="25" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" fill="#71717A">(05 featured repos)</text>
 </svg>
